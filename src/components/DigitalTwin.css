@@ -10,6 +10,19 @@
   max-width: 520px;
   margin: 0 auto;
   box-shadow: 0 8px 24px rgba(26, 54, 93, 0.25);
+  position: relative;
+  overflow: hidden;
+}
+
+.twin-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+  pointer-events: none;
 }
 
 .twin-header {
